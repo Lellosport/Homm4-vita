@@ -1,0 +1,34 @@
+# Build & cache
+.cache/
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.a
+*.elf
+*.self
+*.bin
+*.sfo
+*.vpk
+
+# File proprietari di gioco (Heroes of Might and Magic IV)
+game/
+*.exe
+*.dll
+*.h4r
+*.h4c
+*.bik
+*.mp3
+*.ogg
+*.wav
+
+# Log e file temporanei
+*.log
+log.txt
+rehomm4.log
+*.bak
+*.swp
+*~
+.DS_Store
