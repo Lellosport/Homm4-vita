@@ -1,0 +1,23 @@
+ReHoMM4 (PS Vita Port) - Third-Party Notices
+
+This project includes or links against the following third-party software:
+
+1. x86recomp
+   Used as the static recompilation runtime and lifter base.
+   Please refer to the LICENSE file inside `third_party/x86recomp` for full terms.
+
+2. HoMM4Deadware (portions in h4/src/window_dump.cpp)
+   Copyright (c) 2026 LeoDeadware
+   Licensed under the MIT License (https://github.com/LeoDeadware/HoMM4Deadware).
+
+3. SDL3 / VitaSDK / zlib / Berkeley SoftFloat
+   Used for windowing, rendering, audio, compression, and floating-point support
+   on PlayStation Vita. Each component retains its own license and copyright notice.
+
+Trademark & Copyright Disclaimer:
+"Heroes of Might and Magic" and "Heroes of Might and Magic IV" are trademarks
+or registered trademarks of their respective owners (Ubisoft Entertainment /
+New World Computing / The 3DO Company). This is an unofficial fan-made homebrew
+port and is not affiliated with, endorsed by, or sponsored by any trademark holder.
+No copyrighted game assets, executables, or data archives are distributed with
+this repository or its releases.
